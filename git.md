@@ -1,5 +1,10 @@
 # Git Tutorials
 
+* git config --global http.proxy 127.0.0.1:8087 -> proxy setup
+* git config --global https.proxy 127.0.0.1:8087 -> proxy setup
+* git config --global --unset http.proxy
+* git config --global --unset https.proxy
+
 current branch is called HEAD<br>
 **adding ssh key**
 * ssh-keygen -t rsa -C "your@email.com"
