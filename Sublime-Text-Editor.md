@@ -1,4 +1,25 @@
 # Shortcut
+* Ctrl+ Enter - Insert line after
+* Ctrl + Shift + Enter - Insert Line Before
+* Ctrl + Shift + Up - Move line up
+* Ctrl + Shift + Down - Move line down
+* Ctrl + L - Select line
+* Ctrl + D - Select Word
+* Ctrl + M - Go to start or end of parenthesis
+* Ctrl + Shift + M - Select content of current parenthesis
+* Ctrl + KK - Delete from cusrsor to end
+* Ctrl + K + Backspace - Delete from cursor to start
+* Ctrl + ] - Indent current line
+* Ctrl + [ - Unindent current line
+* Ctrl + Shift + D - Duplicate line
+* Ctrl + J - Join current and below line
+* Ctrl + / - comment single line
+* Ctrl + Shift + / - Block comment
+* Ctrl + Shift + V - Paste and indent correctly
+* Ctrl + Space - Select next autocomplete
+* Alt + Shift + W - Wrap selection in HTML Tag
+* Alt + . -  Close HTML Current Tag
+
 
 # Plugin
 ## Emmet
