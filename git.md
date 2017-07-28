@@ -1,13 +1,14 @@
 # Git Tutorials
 
 ![git story](https://i.stack.imgur.com/caci5.png)
+[https://medium.freecodecamp.org/git-cheat-sheet-and-best-practices-c6ce5321f52](https://medium.freecodecamp.org/git-cheat-sheet-and-best-practices-c6ce5321f52)
 
 * git config --global http.proxy 127.0.0.1:8087 -> proxy setup
 * git config --global https.proxy 127.0.0.1:8087 -> proxy setup
 * git config --global --unset http.proxy
 * git config --global --unset https.proxy
 
-current branch is called HEAD<br>
+* the current branch is called HEAD<br>
 **adding ssh key**
 * ssh-keygen -t rsa -C "your@email.com"
 * it is ask for file in which you save your key
@@ -28,9 +29,13 @@ can be connect using ssh
  * git config --global user.name "Your Name"
  * git config --global user.email "you@email.com"
 
+### git clone <url>
 
 ### git init - to initialise
- * git init newProj
+* git init newProj
+* If you don’t initialize Git, you cannot run any other Git commands within that repo.
+* default name of remote repo is origin
+* 
 
 
 ### git add
@@ -90,36 +95,47 @@ rebase care about the order of commit and rewrite the commit history
 
 
 ### git merge
- * 
+* create new branch using git branch, add some commit, switched to master branch, git merge <branch_name>, it will merge to master branch.
+* git merge <branch_name>
+ 
 
 ### git pull
-combination of git fetch and git merge
- * git pull --rebase //combination of git fetch and git rebase
+* Recent changes from remote 
+* the combination of git fetch and git merge
+* git pull --rebase //combination of git fetch and git rebase
 
 ### git log
- * git log // see list of commit
- * for exit Shift + zz if it is too long
- * git log --oneline // show commits in one line format
+* git log // see list of commit
+* for exit Shift + zz if it is too long
+* git log --oneline // show commits in one line format
+* git checkout commit_id
+* git push -f origin master
 
 ### git diff
 compare between local changes to remote changes
- * git diff //compare between local commit and workspace
- * git diff --cached //compare between staging area and workspace 
+* git diff //compare between local commit and workspace
+* git diff --cached //compare between staging area and workspace 
+* git diff --stat
 
 ### git remote
- * git remote -v // current configured remote repository
- * git remote add origin https://github.com/githubuser/project_on_git.git // origin is alias for url
+* git remote -v // current configured remote repository
+* git remote add origin https://github.com/githubuser/project_on_git.git // origin is alias for url
+* git remote set-url origin <url>
 
 ### git push
  * git push origin master //push to origin @ master branch
 
 ### git checkout
- * git checkout <branch_name> //switched to <branch_name>
- * git checkout <commit_hash> // switched to partiular commit hash
- * git checkout <tag_annotation> // switched to particular tag id
+* switched to an existing branch
+* git checkout <branch_name> //switched to <branch_name>
+* git checkout -b <branch_name> //create a new branch and switched to it
+* git checkout <commit_hash> // switched to partiular commit hash
+* git checkout <tag_annotation> // switched to particular tag id
  
 
 ### git branch
+* shows all branches on your local machine
+
  * git branch //show list of branch
  * git branch <branch_name> //create new branch
  * git branch -d <branch_name> // delete branch
