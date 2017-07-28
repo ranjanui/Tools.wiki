@@ -1,5 +1,7 @@
 # Git Tutorials
 
+![git story](https://i.stack.imgur.com/caci5.png)
+
 * git config --global http.proxy 127.0.0.1:8087 -> proxy setup
 * git config --global https.proxy 127.0.0.1:8087 -> proxy setup
 * git config --global --unset http.proxy
