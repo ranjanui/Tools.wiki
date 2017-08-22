@@ -10,3 +10,26 @@
 * convert data into required result by performing specific operation on them
 * Template can be used to perform data operation
 
+## Collections
+
+## Arrays
+
+## Functions
+
+## Objects
+#### extend
+* 
+
+
+## Utilities
+
+## OOPS Style
+* You can use Underscore in either an object-oriented or a functional style
+```
+_.map([1, 2, 3], function(n){ return n * 2; });
+_([1, 2, 3]).map(function(n){ return n * 2; });
+```
+
+## Chaining
+
+
