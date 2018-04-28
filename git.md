@@ -1,3 +1,9 @@
+* [Git Everyday Command](https://git-scm.com/docs/giteveryday)
+* some time it showing you are not able to push as you switched git user and while pushing the code it still taking your old user name, in that case you need to update your ssh user
+```
+git remote set-url origin https://yourUser@github.com/yourUser/gitRepo
+``` 
+
 # Git Tutorials
 
 ![git story](https://i.stack.imgur.com/caci5.png)
@@ -31,7 +37,7 @@ can be connect using ssh
 
 ### git clone <url>
 
-### git init - to initialise
+### git init - create empty git/to reinitialise
 * git init newProj
 * If you don’t initialize Git, you cannot run any other Git commands within that repo.
 * default name of remote repo is origin
